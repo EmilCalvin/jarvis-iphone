@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap');
+:root{color-scheme:dark;--cyan:#69dfff;--blue:#168acb;--muted:#7c9db5;--bg:#061322}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 25%,#103554 0,#081b2d 36%,#030a12 78%);color:#e8f8ff;font-family:Rajdhani,system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(82,191,255,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(82,191,255,.2) 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+.app{width:min(100%,650px);min-height:100svh;margin:auto;padding:calc(18px + env(safe-area-inset-top)) 22px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;position:relative}
+.topbar,.status,.brand,.section-label{display:flex;align-items:center;justify-content:space-between}
+.brand{font:500 10px Orbitron,sans-serif;letter-spacing:1.2px;color:#8abbd4;gap:8px}.brand-dot,.status-light{width:7px;height:7px;border-radius:50%;background:#56e6ff;box-shadow:0 0 10px #56e6ff}.separator{color:#315a72}
+.status{gap:7px;font:10px Orbitron,sans-serif;color:#75d7f4;letter-spacing:.7px}
+.hero{text-align:center;padding:35px 0 22px}.eyebrow,.section-label{font:10px Orbitron,sans-serif;letter-spacing:2px;color:#6aa9c9}
+h1{font:600 clamp(32px,9vw,49px) Orbitron,sans-serif;letter-spacing:5px;margin:9px 0 4px;color:#d9f6ff;text-shadow:0 0 18px #25baff}
+.subtitle{font:9px Orbitron,sans-serif;letter-spacing:1.2px;color:#6c9eb9;margin:0}
+.reactor-wrap{height:225px;width:225px;margin:17px auto 5px;position:relative;display:grid;place-items:center}
+.reactor{height:128px;width:128px;border-radius:50%;border:2px solid #6de7ff;display:grid;place-items:center;box-shadow:0 0 12px #20bfff, inset 0 0 20px #138dcc,0 0 45px #087cb8;position:relative;background:radial-gradient(circle,#0c6b9b 0,#07304d 53%,#061827 70%)}
+.reactor:before,.reactor:after{content:"";position:absolute;border-radius:50%;border:1px solid #4bcfff;inset:10px}.reactor:after{inset:22px;border-style:dashed;opacity:.7}
+.reactor-core{height:47px;width:47px;border-radius:50%;background:#c9f8ff;box-shadow:0 0 12px 6px #70e7ff,0 0 45px 16px #138bce}
+.orbit{position:absolute;border:1px solid rgba(75,204,255,.6);border-radius:50%;inset:10px;transform:rotate(-25deg) scaleY(.48)}.orbit-two{inset:20px;transform:rotate(55deg) scaleY(.68);border-style:dashed}
+.reactor-label{position:absolute;bottom:7px;font:10px Orbitron,sans-serif;letter-spacing:4px;color:#6fcff1}.reactor-label span{color:#2788b8}
+.greeting{font:600 23px Rajdhani,sans-serif;margin:8px 0 0}.hint{font-size:15px;color:#89abc0;margin:3px 0}
+.conversation{border-top:1px solid #17425b;border-bottom:1px solid #17425b;padding:13px 0;min-height:105px;max-height:190px;overflow:auto}
+.section-label{font-size:9px;letter-spacing:1.3px}.messages{padding-top:10px;display:flex;flex-direction:column;gap:10px}
+.message{border-left:2px solid #2ba9d9;padding:5px 10px;background:rgba(13,52,77,.38)}.message.user{border-left-color:#7c9db5}.who{font:10px Orbitron,sans-serif;color:#71d7f7}.message p{margin:3px 0 0;font-size:16px;line-height:1.3;color:#d9eff8}
+.controls{margin-top:auto;padding-top:20px}.mic-button{width:100%;min-height:57px;border:1px solid #47c9f5;border-radius:9px;background:linear-gradient(100deg,#0b4265,#0875a5);color:white;font:600 13px Orbitron,sans-serif;letter-spacing:1.2px;box-shadow:0 0 20px #0879aa55;display:flex;align-items:center;justify-content:center;gap:12px}
+.mic-button:active{transform:scale(.99)}.mic-button.listening{background:linear-gradient(100deg,#6a2534,#a72e45);border-color:#ff8b9b;box-shadow:0 0 22px #ef476f55}.mic-icon{font-size:20px}
+.privacy-note{text-align:center;color:#7196ad;font-size:12px;margin:9px 0 14px}.lock{color:#6bdfff;margin-right:5px}
+.text-entry{display:flex;gap:8px}.text-entry input{min-width:0;flex:1;background:#071b2b;border:1px solid #1c506b;border-radius:8px;padding:13px;color:white;font:16px Rajdhani,sans-serif;outline:none}.text-entry input:focus{border-color:#56cfff}.text-entry button{width:48px;border:1px solid #2b9ecb;border-radius:8px;background:#0b4265;color:#dffaff;font-size:22px}
+footer{text-align:center;color:#557a91;font:9px Orbitron,sans-serif;letter-spacing:1.4px;padding-top:18px}footer span{color:#31a8d7}
+@media(min-height:850px){.hero{padding-top:55px}.reactor-wrap{height:250px;width:250px}.reactor{width:145px;height:145px}}

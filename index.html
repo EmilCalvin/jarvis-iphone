@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061322">
+  <meta name="description" content="J.A.R.V.I.S. — assistant personnel">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>J.A.R.V.I.S.</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-dot"></span> STARK INDUSTRIES <span class="separator">/</span> PERSONAL AI</div>
+      <div class="status"><span class="status-light"></span><span id="system-status">SYSTÈME PRÊT</span></div>
+    </header>
+
+    <section class="hero" aria-label="Assistant JARVIS">
+      <div class="eyebrow">INTERFACE PERSONNELLE</div>
+      <h1>J.A.R.V.I.S.</h1>
+      <p class="subtitle">JUST A RATHER VERY INTELLIGENT SYSTEM</p>
+      <div class="reactor-wrap" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="reactor"><div class="reactor-core"></div></div>
+        <div class="reactor-label">J<span>•</span>A<span>•</span>R<span>•</span>V<span>•</span>I<span>•</span>S</div>
+      </div>
+      <p class="greeting" id="greeting">Bonjour, monsieur.</p>
+      <p class="hint" id="hint">Appuyez sur le réacteur pour commencer à parler.</p>
+    </section>
+
+    <section class="conversation" aria-live="polite">
+      <div class="section-label"><span>JOURNAL DE CONVERSATION</span><span id="clock">--:--</span></div>
+      <div id="messages" class="messages">
+        <article class="message jarvis"><span class="who">J.A.R.V.I.S.</span><p>En attente de vos instructions, monsieur.</p></article>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="mic-button" class="mic-button" type="button" aria-label="Activer le microphone">
+        <span class="mic-icon">🎙</span>
+        <span id="mic-label">ACTIVER LE MICRO</span>
+      </button>
+      <p class="privacy-note"><span class="lock">◆</span> Le microphone ne s'active qu'après votre pression.</p>
+      <div class="text-entry">
+        <input id="text-input" type="text" autocomplete="off" placeholder="Ou écrivez à JARVIS…" aria-label="Votre message">
+        <button id="send-button" type="button" aria-label="Envoyer">➤</button>
+      </div>
+    </section>
+
+    <footer>J.A.R.V.I.S. <span>•</span> PROTOTYPE 0.1 <span>•</span> LOCAL</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
